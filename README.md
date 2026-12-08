@@ -66,7 +66,7 @@ You should see:
 ✅ Data cleared
 ✅ Admin user created
    Email: admin@smartlaundry.com
-   Password: admin123
+   Password: Change this password after setup
 ✅ 15 clothing items created
 🎉 Database seeded successfully!
 ```
